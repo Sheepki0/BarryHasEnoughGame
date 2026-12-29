@@ -21,3 +21,11 @@ But I don't care, I learned something from this.
 hehe
 
 Well thanks for reading this!
+<hr>
+<b>THINGS THAT DONT EXIST IN THE GAME:</b>
+I know that you cant play it in a different screen size, i dunno how to do that yet!
+There is no sound since uhhh good question, why is there no sounds??
+Getting the second answer wrong is kinda hard to see because there is no indicator.
+There is no game over really.
+
+Can you even legally call it a game if there is no real game?
