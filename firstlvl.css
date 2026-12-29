@@ -1,0 +1,89 @@
+body {
+    background-color: #e3e6ff;
+    font-family: "VT323";
+    font-weight: 400;
+}
+
+p {
+    margin: 1px;
+}
+
+a {
+    color: black;
+}
+
+.Level {
+    display: flex;
+    justify-content: center;
+}
+
+.LevelBackground {
+    z-index: -1;
+    justify-self: center;    
+}
+
+.Garry {
+    position: absolute;
+    left: 1176px;
+    top: 120px;
+}
+
+.Garry:hover {
+    border: solid;
+    border-color: red;
+    border-width: 4px;
+    left: 1172px;
+    top: 116px;
+}
+
+.Barry {
+    position: absolute;
+    top: 480px;
+}
+
+.Jarry {
+    position: absolute;
+    top: 800px;
+    left: 660px;
+}
+
+.Jarry:hover {
+    border: solid;
+    border-color: green;
+    border-width: 4px;
+    top: 796px;
+    left: 656px;
+}
+
+.Larry {
+    position: absolute;
+    top: 460px;
+    left: 1250px;
+}
+
+.Larry:hover {
+    border: solid;
+    border-color: green;
+    border-width: 4px;    
+    top: 456px;
+    left: 1246px;
+}
+
+
+.introBoxShow,.JarryTextShow,.LarryTextShow,.GarryTextShow {
+    display: block;
+    position: absolute;
+    border: solid;
+    background-color: rgb(245, 215, 159);
+    top: 250px;
+    left: 418px;
+    z-index: 2;
+    font-size: 32px;
+    padding: 8px;
+    border-width: 8px;
+}
+
+.introBoxHidden,.JarryTextHidden,.LarryTextHidde,.GarryTextHidde {
+    display: none;
+}
+
