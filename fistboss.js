@@ -82,8 +82,7 @@ function AnswerChecker() {
             setTimeout(() => {
                 RoundTwo();
             }, 5000);
-            setTimeout(RoundTwo(),5500);        
-        })
+        });
         Answer2.addEventListener("click", () => {
             document.getElementById("GarryText").innerHTML = "That's not an excuse. You have to sign these documents now, Barry!";
         })
@@ -114,7 +113,7 @@ function AnswerChecker() {
 function AnswerChecker2() {
     if (CorrectOption == 1) {
         Answer3.addEventListener("click", () => {
-            document.getElementById("GarryText").innerHTML = "Fine... I will just try another time.";
+            document.getElementById("GarryText").innerHTML = "I have nightmares about that... I-I need to call mum.";
             setTimeout(() => {
                 document.getElementById("ending").classList.remove("endscreenhid");
                 document.getElementById("ending").classList.add("endscreen");
@@ -129,7 +128,7 @@ function AnswerChecker2() {
     }
     else if (CorrectOption == 0) {
         Answer1.addEventListener("click", () => {
-            document.getElementById("GarryText").innerHTML = "Fine... I will just try another time.";
+            document.getElementById("GarryText").innerHTML = "Yea, that would be pretty important. Okay I will just ask someone else then.";
             setTimeout(() => {
                 document.getElementById("ending").classList.remove("endscreenhid");
                 document.getElementById("ending").classList.add("endscreen");
@@ -144,7 +143,7 @@ function AnswerChecker2() {
     }
     else {
         Answer2.addEventListener("click", () => {
-            document.getElementById("GarryText").innerHTML = "Fine... I will just try another time.";
+            document.getElementById("GarryText").innerHTML = "Wait. Really? Well uhm thanks. I will head back then.";
             setTimeout(() => {
                 document.getElementById("ending").classList.remove("endscreenhid");
                 document.getElementById("ending").classList.add("endscreen");
